@@ -5240,8 +5240,9 @@ textarea {
 }
 
 .footer-logo-img {
-  max-height: 48px;
+  max-height: 76px;
   width: auto;
+  max-width: 100%;
   display: block;
 }
 
